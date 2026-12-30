@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday Deal Finder 2026</title>
+<meta name="description" content="24 real Black Friday 2026 deals, checked 27 Nov 2026, each with its store, sale price, usual price, discount and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand">◉ DealBeacon</p>
+    <h1>Black Friday deals worth your money</h1>
+    <p class="lede">24 real deals, checked on 27 Nov 2026 at Amazon, Best Buy, Walmart and
+    Target. Every card shows the sale price, the usual price, the discount, when it
+    was checked, where the price was read — and an honest verdict on whether it is
+    really a deal.</p>
+    <p class="legend"><span class="legend-item"><span class="verdict verdict-new-low">NEW LOW</span> cheapest ever tracked</span>
+      <span class="legend-item"><span class="verdict verdict-strong">STRONG DEAL</span> a genuinely good price</span>
+      <span class="legend-item"><span class="verdict verdict-routine">ROUTINE SALE</span> a small cut — check first</span></p>
+  </div>
+</header>
+<section class="controls wrap" aria-label="Search and filter deals">
+  <input id="search" type="search" placeholder="Search a product, brand or store…" aria-label="Search deals">
+  <label>Category
+    <select id="category" aria-label="Filter by category"></select>
+  </label>
+  <label>Store
+    <select id="store" aria-label="Filter by store"></select>
+  </label>
+  <label>Min. discount
+    <select id="discount" aria-label="Filter by minimum discount">
+      <option value="0">Any</option>
+      <option value="20">20% or more</option>
+      <option value="30">30% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-asc">Lowest price</option>
+      <option value="price-desc">Highest price</option>
+    </select>
+  </label>
+  <label class="check"><input id="hide-routine" type="checkbox"> Hide routine sales</label>
+  <button id="reset" type="button">Reset</button>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on 27 Nov 2026 from a deals source that names the store
+  (named on every card). Discounts are computed from the sale price and the usual
+  price the source quoted. A <strong>NEW LOW</strong> means the cheapest price ever
+  tracked for that product at that store; a <strong>ROUTINE SALE</strong> means the
+  cut is small or the list price was raised first — we say so instead of hiding it.
+  Prices move all day on Black Friday: confirm the price at checkout before you buy.</p>
+  <p>DealBeacon is an independent deal board, not affiliated with Amazon, Best Buy,
+  Walmart, Target or any brand shown. Store names are used only to say where a deal
+  is sold. Black Friday 27 Nov 2026 · Cyber Monday 30 Nov 2026.</p>
+</footer>
+</body>
+</html>
